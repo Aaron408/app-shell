@@ -7,7 +7,7 @@ interface SidebarProps {
 }
 
 const navigationItems = [
-  { icon: Home, label: 'Dashboard', active: true },
+  { icon: Home, label: 'Dashboard', active: true, count: 3 },
   // { icon: CheckSquare, label: 'Mis Tareas', count: 12 },
   // { icon: Calendar, label: 'Calendario', count: 3 },
   // { icon: BarChart3, label: 'Estadísticas' },
